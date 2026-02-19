@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"categoria":{"$numberInt":"1"},"equipo":{"$numberInt":"1"}},"name":"categoria_1_equipo_1","background":true,"unique":true}],"uuid":"742ec2a1c39c403c95bdb136290e0a61","collectionName":"tablaposicions","type":"collection"}

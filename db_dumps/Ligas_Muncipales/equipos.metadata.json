@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"nombre":{"$numberInt":"1"},"categoria":{"$numberInt":"1"}},"name":"nombre_1_categoria_1","background":true,"unique":true}],"uuid":"6f7a3d921890432f91250fe22bb78fd8","collectionName":"equipos","type":"collection"}

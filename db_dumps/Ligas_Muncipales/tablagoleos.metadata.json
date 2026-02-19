@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"temporada":{"$numberInt":"1"},"jugador":{"$numberInt":"1"}},"name":"temporada_1_jugador_1","background":true,"unique":true}],"uuid":"9d7f44f9f8584a1c9fde5a26f8578b37","collectionName":"tablagoleos","type":"collection"}

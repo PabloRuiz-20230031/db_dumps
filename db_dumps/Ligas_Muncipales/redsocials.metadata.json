@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"plataforma":{"$numberInt":"1"}},"name":"plataforma_1","background":true,"unique":true}],"uuid":"a6a80cfdba7d4be1aa785982522df16a","collectionName":"redsocials","type":"collection"}

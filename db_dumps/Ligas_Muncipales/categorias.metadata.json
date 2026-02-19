@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"nombre":{"$numberInt":"1"},"liga":{"$numberInt":"1"}},"name":"nombre_1_liga_1","background":true,"unique":true}],"uuid":"23dc53d56f764aafb4d65222b85adac3","collectionName":"categorias","type":"collection"}
